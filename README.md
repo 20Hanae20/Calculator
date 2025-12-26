@@ -38,4 +38,3 @@ npm run build
 - "AC" efface tout
 - "%" convertit en pourcentage
 - "+/-" change le signe du nombre
-
